@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>4TOPIA SHOES - Zapatillas Urbanas con Toda la Onda</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <nav class="nav">
+            <div class="nav-brand">
+                <h1 class="brand-title">4PIA SHOES</h1>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link">Inicio</a></li>
+                <li><a href="#modelos" class="nav-link">Modelos</a></li>
+                <li><a href="#pagos" class="nav-link">Pagos</a></li>
+                <li><a href="#contacto" class="nav-link">Contacto</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Sección Home -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <div class="hero-text">
+                <div class="hero-logo">
+                    <img src="logo.png" alt="4PIA SHOES" class="main-logo">
+                </div>
+                <p class="hero-subtitle">Descubre nuestra colección de zapatillas urbanas con el mejor estilo y comodidad</p>
+                <button class="cta-button" onclick="scrollToSection('modelos')">
+                    Ver Modelos
+                    <i class="fas fa-arrow-down"></i>
+                </button>
+            </div>
+            <div class="hero-image">
+                <img src="https://images.unsplash.com/photo-1549298916-b41d501d3772?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80" alt="Zapatillas Urbanas">
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección Modelos -->
+    <section id="modelos" class="models">
+        <div class="container">
+            <h2 class="section-title">Nuestros Modelos</h2>
+            <div class="models-grid">
+                <div class="model-card">
+                    <div class="model-image">
+                        <img src="https://images.unsplash.com/photo-1606107557195-0e29a4b5b4aa?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&q=80" alt="Vans Classic">
+                    </div>
+                    <div class="model-info">
+                        <h3>Vans Classic</h3>
+                        <p>Zapatilla clásica de skate con suela vulcanizada y diseño atemporal</p>
+                        <div class="model-price">$45.000</div>
+                        <button class="whatsapp-button" onclick="openWhatsApp('Vans Classic', '45000')">
+                            <i class="fab fa-whatsapp"></i>
+                            Comprar por WhatsApp
+                        </button>
+                    </div>
+                </div>
+
+                <div class="model-card">
+                    <div class="model-image">
+                        <img src="https://images.unsplash.com/photo-1608231387042-66d1773070a5?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&q=80" alt="Nike Air Force 1">
+                    </div>
+                    <div class="model-info">
+                        <h3>Nike Air Force 1</h3>
+                        <p>Icono del streetwear con tecnología Air y diseño premium</p>
+                        <div class="model-price">$85.000</div>
+                        <button class="whatsapp-button" onclick="openWhatsApp('Nike Air Force 1', '85000')">
+                            <i class="fab fa-whatsapp"></i>
+                            Comprar por WhatsApp
+                        </button>
+                    </div>
+                </div>
+
+                <div class="model-card">
+                    <div class="model-image">
+                        <img src="https://images.unsplash.com/photo-1600269452121-4f2416e55c28?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&q=80" alt="Adidas Superstar">
+                    </div>
+                    <div class="model-info">
+                        <h3>Adidas Superstar</h3>
+                        <p>Clásico con la icónica puntera de concha y suela de goma</p>
+                        <div class="model-price">$65.000</div>
+                        <button class="whatsapp-button" onclick="openWhatsApp('Adidas Superstar', '65000')">
+                            <i class="fab fa-whatsapp"></i>
+                            Comprar por WhatsApp
+                        </button>
+                    </div>
+                </div>
+
+                <div class="model-card">
+                    <div class="model-image">
+                        <img src="https://images.unsplash.com/photo-1606107557195-0e29a4b5b4aa?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&q=80" alt="Converse Chuck Taylor">
+                    </div>
+                    <div class="model-info">
+                        <h3>Converse Chuck Taylor</h3>
+                        <p>El clásico por excelencia, perfecto para cualquier ocasión</p>
+                        <div class="model-price">$55.000</div>
+                        <button class="whatsapp-button" onclick="openWhatsApp('Converse Chuck Taylor', '55000')">
+                            <i class="fab fa-whatsapp"></i>
+                            Comprar por WhatsApp
+                        </button>
+                    </div>
+                </div>
+
+                <div class="model-card">
+                    <div class="model-image">
+                        <img src="https://images.unsplash.com/photo-1608231387042-66d1773070a5?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&q=80" alt="Nike Dunk Low">
+                    </div>
+                    <div class="model-info">
+                        <h3>Nike Dunk Low</h3>
+                        <p>Diseño versátil con excelente amortiguación y estilo urbano</p>
+                        <div class="model-price">$75.000</div>
+                        <button class="whatsapp-button" onclick="openWhatsApp('Nike Dunk Low', '75000')">
+                            <i class="fab fa-whatsapp"></i>
+                            Comprar por WhatsApp
+                        </button>
+                    </div>
+                </div>
+
+                <div class="model-card">
+                    <div class="model-image">
+                        <img src="https://images.unsplash.com/photo-1600269452121-4f2416e55c28?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&q=80" alt="Adidas Gazelle">
+                    </div>
+                    <div class="model-info">
+                        <h3>Adidas Gazelle</h3>
+                        <p>Clásico deportivo reconvertido en icono del streetwear</p>
+                        <div class="model-price">$60.000</div>
+                        <button class="whatsapp-button" onclick="openWhatsApp('Adidas Gazelle', '60000')">
+                            <i class="fab fa-whatsapp"></i>
+                            Comprar por WhatsApp
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección Pagos y Envíos -->
+    <section id="pagos" class="payment-shipping">
+        <div class="container">
+            <h2 class="section-title">Formas de Pago y Envíos</h2>
+            
+            <div class="payment-shipping-content">
+                <div class="payment-section">
+                    <h3>Métodos de Pago</h3>
+                    <div class="payment-methods">
+                        <div class="payment-method">
+                            <i class="fas fa-credit-card"></i>
+                            <span>Mercado Pago</span>
+                        </div>
+                        <div class="payment-method">
+                            <i class="fas fa-university"></i>
+                            <span>Transferencia Bancaria</span>
+                        </div>
+                        <div class="payment-method">
+                            <i class="fas fa-money-bill-wave"></i>
+                            <span>Efectivo</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="shipping-section">
+                    <h3>Envíos</h3>
+                    <div class="shipping-options">
+                        <div class="shipping-option">
+                            <i class="fas fa-shipping-fast"></i>
+                            <div class="shipping-info">
+                                <h4>Moto en CABA</h4>
+                                <p>Entrega en el día - $2.000</p>
+                            </div>
+                        </div>
+                        <div class="shipping-option">
+                            <i class="fas fa-truck"></i>
+                            <div class="shipping-info">
+                                <h4>Correo Argentino</h4>
+                                <p>3-5 días hábiles - $3.500</p>
+                            </div>
+                        </div>
+                        <div class="shipping-option">
+                            <i class="fas fa-store"></i>
+                            <div class="shipping-info">
+                                <h4>Retiro en Local</h4>
+                                <p>Sin costo - Coordinar horarios</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección Contacto -->
+    <section id="contacto" class="contact">
+        <div class="container">
+            <h2 class="section-title">Contacto</h2>
+            <div class="contact-content">
+                <div class="contact-text">
+                    <p>¿Tenés dudas sobre algún modelo o querés hacer una consulta personalizada? ¡No dudes en escribirnos!</p>
+                    <p>Estamos disponibles de lunes a viernes de 9:00 a 18:00 hs.</p>
+                </div>
+                
+                <div class="contact-buttons">
+                    <a href="https://wa.me/5491123994612?text=Hola! Me interesa conocer más sobre sus zapatillas urbanas" class="contact-button whatsapp-contact" target="_blank">
+                        <i class="fab fa-whatsapp"></i>
+                        Contactar por WhatsApp
+                    </a>
+                    
+                    <div class="social-links">
+                        <a href="https://instagram.com/urbankicks" class="social-link" target="_blank">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="mailto:info@urbankicks.com" class="social-link">
+                            <i class="fas fa-envelope"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 4TOPIA SHOES. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html> 
